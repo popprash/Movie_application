@@ -4,13 +4,6 @@
 @import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap");
 
 @import "tailwindcss";
-.bg-main {
-  min-height: 100vh;
-  background-image: url("/BG.png");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-}
 @theme {
   --color-primary: #030014;
 
@@ -25,7 +18,7 @@
 
   --breakpoint-xs: 480px;
 
-  --background-image-hero-pattern: url("/hero-bg.png");
+  --background-image-hero-pattern: url("/BG.png");
 }
 
 @layer base {

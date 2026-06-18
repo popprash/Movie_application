@@ -76,7 +76,7 @@ const App = () => {
     loadTrendingMovies();
   }, []);
   return (
-    <main className="bg-main">
+    <main >
       <div className="pattern" />
       <div className="wrapper">
         <header>
